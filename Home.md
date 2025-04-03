@@ -64,21 +64,44 @@ Details of the fields within each document, including data types and any relatio
 <img width="653" alt="Screen Shot 2025-04-03 at 10 16 23 AM" src="https://github.com/user-attachments/assets/7c28addf-62c8-4f5a-9179-7060df9d7fef" />
 
 - **Metrics Collection:** 
-Happiness
-Metric Name: Net Promoter Score (NPS)
-How to Collect: At some point within the app, prompt the user to optionally rate their experience out of 10. Negative reviews are generally scored 0-6, and positive scores are 7-10.
-Engagement
-Metric Name: Daily Active Users (DAU)
-How to Collect: Use built in active users collection with Google Analytics for Firebase.
-Adoption
-Metric Name: Adoption Rate
-How to Collect: Track the New Users metric in firebase to see how many first-time users opened the app.
-Retention
-Metric Name: Retention (R)
-How to Collect: measure how many users use the app through a month, how many return, how many like songs, and how many people engage with notifications
-Task Success
-Metric Name: Click-Through Rate (CTR)
-How to Collect: See how many users make it from account creation, to connecting their Spotify account, to getting recommendations, to saving recommendations... and performing other actions in the app.
+## Metrics (HEART Framework)
+
+### Happiness
+- **Metric Name:** Net Promoter Score (NPS)
+- **How to Collect:**  
+  Prompt users within the app to optionally rate their experience on a scale of 0–10.  
+  - Scores 0–6 = Negative  
+  - Scores 7–10 = Positive
+
+### Engagement
+- **Metric Name:** Daily Active Users (DAU)
+- **How to Collect:**  
+  Use built-in active user tracking provided by Google Analytics for Firebase.
+
+### Adoption
+- **Metric Name:** Adoption Rate
+- **How to Collect:**  
+  Track the "New Users" metric in Firebase to monitor how many first-time users open the app.
+
+### Retention
+- **Metric Name:** Retention (R)
+- **How to Collect:**  
+  Measure how many users:  
+  - Use the app consistently throughout a month  
+  - Return to the app after their first use  
+  - Like songs  
+  - Engage with notifications
+
+### Task Success
+- **Metric Name:** Click-Through Rate (CTR)
+- **How to Collect:**  
+  Track the user flow across the following stages:  
+  - Account creation  
+  - Connecting Spotify account  
+  - Receiving recommendations  
+  - Saving recommendations  
+  - Performing additional actions within the app
+
 
 # F. API Documentation
 
