@@ -110,6 +110,32 @@ Details of the fields within each document, including data types and any relatio
 ## API Endpoints  
 List of API endpoints with descriptions of their purpose.
 
+### 1. [OpenWeatherMap API](https://api.openweathermap.org/data/2.5/weather?appid=1e86bed9ee2097338fe27b9cadb604f4&units=imperial)
+- **Purpose:** Retrieves current weather data.
+- **Method:** `GET`
+- **Query Parameters:**
+  - `appid`: API key for authentication
+  - `units`: Measurement units (Fahrenheit)
+
+---
+
+### 2. [Callback API](https://callback-nqeqw2nsyq-uc.a.run.app)
+- **Purpose:** Handles OAuth callback or other asynchronous server-side events.
+- **Method:** `POST` 
+
+---
+
+### 3. [Spotify Callback API](https://spotifycallback-nqeqw2nsyq-uc.a.run.app)
+- **Purpose:** Endpoint used to handle Spotify OAuth login callback.
+- **Method:** `GET`
+
+---
+
+### 4. [Spotify User Profile API](https://api.spotify.com/v1/me)
+- **Purpose:** Retrieves the authenticated Spotify user's profile information.
+- **Method:** `GET`
+- **Authentication:** Requires Bearer Token (OAuth 2.0)
+
 ## Request and Response Formats  
 Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, provide the JSON schema.
 
