@@ -6,7 +6,7 @@ Cyra, Emily, Omar, Marcus Diaz, Michael
 
 # A. Overview
 
-**Project Name:**  Put U On
+**Project Name:** ** Put U On **
 **Purpose:** Provide a high-level overview of the project, including its goals and objectives.  
 **Brief Description:**  
 **Main Features:**  
