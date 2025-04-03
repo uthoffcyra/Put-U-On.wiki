@@ -1,10 +1,12 @@
 Welcome to the Put U On wiki!
 
+Cyra, Emily, Omar, Marcus Diaz, Michael
+
 ## Table of Contents
 
 # A. Overview
 
-**Project Name:**  
+**Project Name:**  Put U On
 **Purpose:** Provide a high-level overview of the project, including its goals and objectives.  
 **Brief Description:**  
 **Main Features:**  
