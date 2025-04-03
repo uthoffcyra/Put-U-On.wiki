@@ -1,4 +1,4 @@
-Welcome to the Put U On wiki!
+![heart Frame](file:///Users/marcusdiaz/Desktop/Screen%20Shot%202025-04-03%20at%2010.16.23%20AM.png)Welcome to the Put U On wiki!
 
 Cyra, Emily, Omar, Marcus Diaz, Michael
 
@@ -60,8 +60,9 @@ Details of the fields within each document, including data types and any relatio
 305Soft standard JSON schema
 
 # E. Metrics
+- **Metrics Description:**
+<img width="653" alt="Screen Shot 2025-04-03 at 10 16 23 AM" src="https://github.com/user-attachments/assets/7c28addf-62c8-4f5a-9179-7060df9d7fef" />
 
-- **Metrics Description:** Based on the HEART framework  
 - **Metrics Collection:** Formerly documented in `METRICS.md`
 
 # F. API Documentation
