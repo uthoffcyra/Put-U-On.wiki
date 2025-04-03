@@ -139,8 +139,23 @@ List of API endpoints with descriptions of their purpose.
 ## Request and Response Formats  
 Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, provide the JSON schema.
 
-## Authentication  
-Description of any authentication mechanisms used (e.g., API keys and how they are managed).
+## Authentication
+
+### 1. **Spotify API**
+- **Authentication Type:** OAuth 2.0
+- **How It Works:**
+  - Users are redirected to Spotify’s authorization page to log in and grant access.
+  - After successful login, Spotify redirects the user to your callback endpoint (`https://spotifycallback-nqeqw2nsyq-uc.a.run.app`) with an authorization code.
+  - Your app exchanges this code for an access token and refresh token.
+  - Authenticated API requests (e.g., to `https://api.spotify.com/v1/me`) must include:
+    ```
+    Authorization: Bearer <ACCESS_TOKEN>
+    ```
+
+### 2. **Spotify Callback Endpoint**
+- **URL:** `https://spotifycallback-nqeqw2nsyq-uc.a.run.app`
+- **Authentication Type:** Part of OAuth 2.0 flow
+- **Purpose:** Handles the redirect from Spotify during authentication and exchanges the authorization code for access and refresh tokens.
 
 # G. Backend Services
 
