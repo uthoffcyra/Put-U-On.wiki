@@ -7,9 +7,17 @@ Cyra, Emily, Omar, Marcus Diaz, Michael
 # A. Overview
 
 **Project Name:**  
-**Purpose:** Provide a high-level overview of the project, including its goals and objectives.  
+Put U On 
+
+**Purpose:**
+Provide a high-level overview of the project, including its goals and objectives.  
+Put U On aims to help users discover new music and break out of their usual listening patterns by offering personalized album recommendations based on mood, weather, and suggestions from real people.
+
 **Brief Description:**  
+Put U On is a music discovery app designed to solve common challenges listeners face when trying to find fresh, meaningful music. The app curates album recommendations using mood-based algorithms and allows friends to share music suggestions. It targets younger audiences interested in exploring new genres and connecting through music.
+
 **Main Features:**  
+
 **Technologies Used:** Dart/Flutter, FlutterFlow, Firestore, Firebase, Figma
 
 # B. Architecture
