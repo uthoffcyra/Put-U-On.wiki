@@ -1,6 +1,6 @@
 Welcome to the Put U On wiki!
 
-Cyra, Emily, Omar, Marcus Diaz, Michael
+Cyra, Emily, Marcus Diaz, Michael, Omar
 
 ## Table of Contents
 
