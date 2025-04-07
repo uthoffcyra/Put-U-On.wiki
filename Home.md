@@ -39,7 +39,7 @@ Overview of the backend structure, including the server, database, and third-par
 
 ## Wireframes  
 Visual sketches of each app screen.
-
+<img width="1440" alt="Screen Shot 2025-04-07 at 10 48 30 AM" src="https://github.com/user-attachments/assets/51a91aff-618c-4cb4-b9a0-f5ddb6cf9eb2" />
 ## App Screen Flow  
 Flowchart showing the sequence of user interactions and transitions between screens.
 
