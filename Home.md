@@ -39,6 +39,8 @@ Overview of the backend structure, including the server, database, and third-par
 
 ## Wireframes  
 Visual sketches of each app screen.
+Description of each collection and the structure of its documents.
+<img width="1440" alt="Screen Shot 2025-04-07 at 10 54 56 AM" src="https://github.com/user-attachments/assets/3c22799f-cb75-4c4e-a5b3-a42bbbebe4d9" />
 <img width="1440" alt="Screen Shot 2025-04-07 at 10 48 30 AM" src="https://github.com/user-attachments/assets/51a91aff-618c-4cb4-b9a0-f5ddb6cf9eb2" />
 ## App Screen Flow  
 Flowchart showing the sequence of user interactions and transitions between screens.
@@ -51,7 +53,7 @@ Flowchart showing the sequence of user interactions and transitions between scre
 Visual representation of the collections and documents.
 
 ## Collections and Documents  
-Description of each collection and the structure of its documents.
+
 
 ## Fields and Data Types  
 Details of the fields within each document, including data types and any relationships between collections.
