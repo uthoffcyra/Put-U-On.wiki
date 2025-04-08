@@ -50,11 +50,13 @@ Details of the fields within each document, including data types and any relatio
 
 **Purpose:** Detail the structure of the Firestore database used in the app.
 
-The Firestore database uses a `users` collection to store all user-related data. Each document represents a unique user, identified by their UID. Fields include basic profile info, login metrics, and custom tags. The schema is designed for quick access to user data and supports future expansion via subcollections.
+The Firestore database stores structured user and music data. The `users` collection holds individual user profiles, while the `liked_songs` collection tracks songs rated by users. Relationships are maintained using document references, such as linking each liked song to a specific user.
+
+---
 
 #### users Collection
 
-| Field Name     | Data Type       |
+| Field Name     | Data Type         |
 |----------------|------------------|
 | email          | String           |
 | display_name   | String           |
@@ -64,10 +66,23 @@ The Firestore database uses a `users` collection to store all user-related data.
 | phone_number   | String           |
 | location       | String           |
 | user_name      | String           |
-| recommendation | Integer          |
+| reccomendation | Integer          |
 | NPS            | Double           |
 | login_count    | Integer          |
 | manual_tags    | List\<String\>   |
+
+---
+
+#### liked_songs Collection
+
+| Field Name   | Data Type              |
+|--------------|------------------------|
+| song_title   | String                 |
+| artist       | String                 |
+| rating       | Integer                |
+| user         | Doc Reference (users)  |
+
+Each document in `liked_songs` is associated with a user and includes metadata such as song title, artist, and a numeric rating.
 
 ## Database Diagram  
 Visual representation of the collections and documents.
