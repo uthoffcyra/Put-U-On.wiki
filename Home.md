@@ -50,7 +50,7 @@ Details of the fields within each document, including data types and any relatio
 
 **Purpose:** Detail the structure of the Firestore database used in the app.
 
-The Firestore database consists of collections like `users`, `liked_songs`, and `recommendations`. Each collection contains documents with structured fields such as strings, timestamps, and references. Relationships between users and music data are maintained via document IDs and subcollections. The schema supports efficient querying for user data, mood-based suggestions, and shared recommendations.
+The Firestore database uses a `users` collection to store all user-related data. Each document represents a unique user, identified by their UID. Fields include basic profile info, login metrics, and custom tags. The schema is designed for quick access to user data and supports future expansion via subcollections.
 
 #### users Collection
 
