@@ -64,7 +64,7 @@ The Firestore database uses a `users` collection to store all user-related data.
 | phone_number   | String           |
 | location       | String           |
 | user_name      | String           |
-| reccomendation | Integer          |
+| recommendation | Integer          |
 | NPS            | Double           |
 | login_count    | Integer          |
 | manual_tags    | List\<String\>   |
