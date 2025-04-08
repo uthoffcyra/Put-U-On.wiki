@@ -46,11 +46,28 @@ Description of each collection and the structure of its documents.
 Flowchart showing the sequence of user interactions and transitions between screens.
 Details of the fields within each document, including data types and any relationships between collections.
 <img width="1440" alt="Screen Shot 2025-04-07 at 11 02 02 AM" src="https://github.com/user-attachments/assets/5406ba4d-e809-4773-ba77-410248509af1" />
-# D. Database Schema
+### D. Database Schema
 
 **Purpose:** Detail the structure of the Firestore database used in the app.
 
-The Firestore database consists of collections like `users`, `recommendations`, and `moods`. Each collection contains documents with structured fields such as strings, timestamps, and references. Relationships between users and recommendations are maintained via document IDs and subcollections. The schema supports efficient querying for user data, mood-based suggestions, and shared recommendations.
+The Firestore database consists of collections like `users`, `liked_songs`, and `recommendations`. Each collection contains documents with structured fields such as strings, timestamps, and references. Relationships between users and music data are maintained via document IDs and subcollections. The schema supports efficient querying for user data, mood-based suggestions, and shared recommendations.
+
+#### users Collection
+
+| Field Name     | Data Type       |
+|----------------|------------------|
+| email          | String           |
+| display_name   | String           |
+| photo_url      | Image Path       |
+| uid            | String           |
+| created_time   | DateTime         |
+| phone_number   | String           |
+| location       | String           |
+| user_name      | String           |
+| reccomendation | Integer          |
+| NPS            | Double           |
+| login_count    | Integer          |
+| manual_tags    | List\<String\>   |
 
 ## Database Diagram  
 Visual representation of the collections and documents.
