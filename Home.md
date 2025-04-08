@@ -50,6 +50,8 @@ Details of the fields within each document, including data types and any relatio
 
 **Purpose:** Detail the structure of the Firestore database used in the app.
 
+The Firestore database consists of collections like `users`, `recommendations`, and `moods`. Each collection contains documents with structured fields such as strings, timestamps, and references. Relationships between users and recommendations are maintained via document IDs and subcollections. The schema supports efficient querying for user data, mood-based suggestions, and shared recommendations.
+
 ## Database Diagram  
 Visual representation of the collections and documents.
 
