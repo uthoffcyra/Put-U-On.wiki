@@ -174,7 +174,8 @@ Overview of Cloud Functions used, their triggers, code, code documentation, and 
 Describe database security rules and how/where they are set.
 
 ## Metrics/Analytics  
-Describe how all metrics are collected, referring to specific services on the backend (e.g., Firebase Analytics).
+
+All metrics are collected using **Firebase Analytics**. The app tracks user engagement, retention, adoption, and task success through custom events and built-in tracking. Key events like account creation, Spotify linking, and recommendation interactions are logged directly from the frontend using Firebase’s analytics tools.
 
 ## Remote Configuration  
 If Remote Configuration is used with your app, describe the configurations controlled by it and the typical instances in which a component would be updated.
