@@ -171,7 +171,7 @@ Configuration and usage of Authentication, including the authentication method(s
 Overview of Cloud Functions used, their triggers, code, code documentation, and deployment.
 
 ## Database Security  
-Describe database security rules and how/where they are set.
+Firestore security rules are defined in the Firebase Console under the **Firestore Rules** tab. These rules control read/write access based on user authentication status. Only authenticated users can read/write specific documents, and additional rules ensure users can only modify their own data.
 
 ## Metrics/Analytics  
 
