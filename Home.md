@@ -174,7 +174,41 @@ List of API endpoints with descriptions of their purpose.
 - **Authentication:** Requires Bearer Token (OAuth 2.0)
 
 ## Request and Response Formats  
-Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, provide the JSON schema.
+
+#### Example Response (OpenWeatherMap API)
+```json
+{
+  "coord": { "lon": -71.4128, "lat": 41.824 },
+  "weather": [
+    { "id": 801, "main": "Clouds", "description": "few clouds", "icon": "02d" }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 45.09,
+    "feels_like": 41.97,
+    "temp_min": 42.66,
+    "temp_max": 47.16,
+    "pressure": 1029,
+    "humidity": 39,
+    "sea_level": 1029,
+    "grnd_level": 1022
+  },
+  "visibility": 10000,
+  "wind": { "speed": 5.75, "deg": 70 },
+  "clouds": { "all": 20 },
+  "dt": 1744295006,
+  "sys": {
+    "type": 1,
+    "id": 5441,
+    "country": "US",
+    "sunrise": 1744279974,
+    "sunset": 1744327226
+  },
+  "timezone": -14400,
+  "id": 5224151,
+  "name": "Providence",
+  "cod": 200
+}
 
 ## Authentication
 
