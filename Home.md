@@ -175,7 +175,8 @@ List of API endpoints with descriptions of their purpose.
 
 ## Request and Response Formats  
 
-#### Example Response (OpenWeatherMap API)
+#### Example JSON Response (OpenWeatherMap API)
+
 ```json
 {
   "coord": { "lon": -71.4128, "lat": 41.824 },
@@ -209,7 +210,6 @@ List of API endpoints with descriptions of their purpose.
   "name": "Providence",
   "cod": 200
 }
-###
 ## Authentication
 
 ### 1. **Spotify API**
