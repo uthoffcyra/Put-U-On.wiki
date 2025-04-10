@@ -198,8 +198,31 @@ Details of the expected request and response formats, including headers, paramet
 
 **Purpose:** Detail the configuration and usage of various services integrated into the app.
 
-## Authentication  
-Configuration and usage of Authentication, including the authentication method(s) used (e.g., email/password, Google, Facebook), and any custom rules or integrations.
+## Authentication
+
+### Overview
+The application uses **email and password authentication** to verify user identities and manage secure access to app features. This method ensures a straightforward and reliable login process for users.
+
+---
+
+### Authentication Method Used
+
+- **Email/Password Authentication**
+  - **Purpose**: Allows users to register and log in using their email address and a secure password.
+  - **Flow**:
+    1. User registers with a valid email and password.
+    2. Credentials are securely stored using encryption (e.g., hashed passwords).
+    3. Upon login, the email and password are verified, and a session or token is created.
+
+---
+
+### Security and Configuration
+
+- **Password Storage**: Passwords are securely hashed before being stored in the database.
+- **Login Validation**: Input is validated to prevent injection attacks and enforce password policies.
+- **Session Management**:
+  - Upon successful login, a session or token is issued to authenticate further requests.
+  - Sessions expire after a defined timeout period for security.
 
 ## Cloud Functions  
 Overview of Cloud Functions used, their triggers, code, code documentation, and deployment.
