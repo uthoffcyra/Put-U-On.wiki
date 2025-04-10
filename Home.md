@@ -209,7 +209,7 @@ List of API endpoints with descriptions of their purpose.
   "name": "Providence",
   "cod": 200
 }
-
+---
 ## Authentication
 
 ### 1. **Spotify API**
