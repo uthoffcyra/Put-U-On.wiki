@@ -20,9 +20,37 @@ Put U On is a music discovery app designed to solve common challenges listeners 
 
 **Technologies Used:** Dart/Flutter, FlutterFlow, Firestore, Firebase, Figma
 
-# B. Architecture
+## B. Architecture
 
-**Purpose:** Detail the structure and components of the app, both frontend and backend.
+### Purpose:
+This section details the technical structure and components of the *Put U On* application, including both frontend and backend architecture.
+
+---
+
+### Frontend Architecture
+
+The frontend is developed using **FlutterFlow**,
+
+- **Sign Up/Login Screen:** Handles account creation and login via email and password.
+- **Onboarding Screen:** Users input their username, name, and general location. There's also a "Connect Spotify" button (current status: implementation or placeholder to be confirmed).
+- **Recommendation Screen:** Displays personalized album recommendations, with actions to like, skip, or share songs.
+- **Algorithm Selection Modal:** Allows users to choose between different recommendation styles, such as:
+  - **Standard Flavor:** Uses genre preferences for traditional recommendations.
+  - **Weather AI Flavor:** Incorporates real-time weather data and mood context for suggestions.
+
+---
+
+### Backend Architecture
+
+The backend includes the following components:
+
+- **User Authentication:** Managed using **Firebase Authentication**, allowing secure login via email/password.
+- **Database:** Likely handled by **Firebase Firestore**, which stores user data such as profiles, genre preferences, and listening history.
+- **Weather Data:** Sourced from the **OpenWeatherMap API**, which provides real-time weather information based on user location.
+- **Music Recommendations:** 
+  - The app intends to eventually incorporate Spotify’s API for music metadata and playback control, but current integration is pending.
+
+---
 
 ## Architecture Diagram  
 Visual representation of the system architecture, showing the interaction between different components.
