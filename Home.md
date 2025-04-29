@@ -52,15 +52,6 @@ The backend includes the following components:
 
 ---
 
-## Architecture Diagram  
-Visual representation of the system architecture, showing the interaction between different components.
-
-## Frontend Architecture  
-Overview of the frontend structure, major components, and libraries used.
-
-## Backend Architecture  
-Overview of the backend structure, including the server, database, and third-party services.
-
 # C. UX Flow
 
 **Purpose:** Describe the user experience flow, including the navigation and interaction within the app.
