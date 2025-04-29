@@ -219,7 +219,6 @@ List of API endpoints with descriptions of their purpose.
 
 ## Authentication
 
-### Overview
 The application uses **email and password authentication** to verify user identities and manage secure access to app features. This method ensures a straightforward and reliable login process for users.
 
 ---
