@@ -106,12 +106,6 @@ Each document in `liked_songs` is associated with a user and includes metadata s
 ## Database Diagram  
 Visual representation of the collections and documents.
 
-## Collections and Documents  
-
-
-## Fields and Data Types  
-
-
 ## JSON Schema  
 305Soft standard JSON schema
 
