@@ -61,10 +61,16 @@ Visual sketches of each app screen.
 Description of each collection and the structure of its documents.
 <img width="1440" alt="Screen Shot 2025-04-07 at 10 54 56 AM" src="https://github.com/user-attachments/assets/3c22799f-cb75-4c4e-a5b3-a42bbbebe4d9" />
 <img width="1440" alt="Screen Shot 2025-04-07 at 10 48 30 AM" src="https://github.com/user-attachments/assets/51a91aff-618c-4cb4-b9a0-f5ddb6cf9eb2" />
+
+
+
 ## App Screen Flow  (subject to change)
 Flowchart showing the sequence of user interactions and transitions between screens.
 Details of the fields within each document, including data types and any relationships between collections.
-<img width="1440" alt="Screen Shot 2025-04-07 at 11 02 02 AM" src="https://github.com/user-attachments/assets/5406ba4d-e809-4773-ba77-410248509af1" />
+
+![Screen Shot 2025-05-04 at 4 36 40 PM](https://github.com/user-attachments/assets/16ac3895-0186-4097-b687-ddc7e60c0e8b)
+![Screen Shot 2025-05-04 at 4 38 01 PM](https://github.com/user-attachments/assets/a88f2740-bda8-4919-9a8e-05312c5d82be)
+
 ### D. Database Schema
 
 **Purpose:** Detail the structure of the Firestore database used in the app.
