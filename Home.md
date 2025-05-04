@@ -228,7 +228,8 @@ List of API endpoints with descriptions of their purpose.
   "id": 5224151,
   "name": "Providence",
   "cod": 200
-}'''
+}
+
 
 ## Authentication
 
