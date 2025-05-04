@@ -274,7 +274,48 @@ Firestore security rules are defined in the Firebase Console under the **Firesto
 
 All metrics are collected using **Firebase Analytics**. The app tracks user engagement, retention, adoption, and task success through custom events and built-in tracking. Key events like account creation, Spotify linking, and recommendation interactions are logged directly from the frontend using Firebase’s analytics tools.
 
-## Remote Configuration  
+## Remote Configuration and A/B Testing
 
-If Remote Configuration is used with your app, describe the configurations controlled by it and the typical instances in which a component would be updated.
+The app uses **Firebase Remote Configuration** together with **Firebase A/B Testing** to remotely adjust and test UI variations without requiring app updates. This is essential for improving user experience, testing new ideas, and ensuring smooth feature rollouts.
 
+### Use Case: A/B Testing for Login/Signup Page
+
+**Purpose:**  
+A/B testing is conducted to experiment with the background color of the login/signup page to determine which variation offers better usability or visual appeal.
+
+**Implementation Details:**
+- **Remote Config Parameter**: Controls the background color value.
+- **Firebase A/B Testing**: Users are randomly assigned to different variants where the background color differs.
+- **FlutterFlow Integration**: Remote Config parameters are fetched by the app to dynamically adjust the UI based on the assigned variant.
+
+**Experiment:**
+- **Name**: Test Background Color
+- **Start Date**: April 7, 2025
+- **Duration**: 63 Days
+- **Status**: Running
+- **Type**: UI Variation
+- **Users**: 1 (for now, limited test group)
+
+---
+
+### Automated Tests
+
+In parallel, **FlutterFlow Automated Tests** are set up to ensure core app flows function correctly during and after experiments. These include:
+
+| Test Name                    | Steps | Description |
+|------------------------------|-------|-------------|
+| log in test                  | 10    | Successful account login |
+| onboarding smooth test       | 10    | Ensures onboarding process runs without errors |
+| US5 User Settings - Navigation | 12 | Tests navigation through user settings |
+| US5 User Settings - Log Out  | 3     | Verifies logout and redirection to login/signup page |
+
+---
+
+### Why This Matters
+
+Using **Remote Config + A/B Testing** together allows product teams to:
+
+- Experiment with new UI features safely.
+- Collect user interaction data without deploying new versions.
+- Adjust or rollback changes instantly if needed.
+- Ensure critical paths remain stable through automated testing.
