@@ -229,7 +229,7 @@ List of API endpoints with descriptions of their purpose.
   "name": "Providence",
   "cod": 200
 }
-
+```
 
 ## Authentication
 
@@ -263,9 +263,11 @@ The application uses **email and password authentication** to verify user identi
   - Sessions expire after a defined timeout period for security.
 
 ## Cloud Functions  
+
 Overview of Cloud Functions used, their triggers, code, code documentation, and deployment.
 
 ## Database Security  
+
 Firestore security rules are defined in the Firebase Console under the **Firestore Rules** tab. These rules control read/write access based on user authentication status. Only authenticated users can read/write specific documents, and additional rules ensure users can only modify their own data.
 
 ## Metrics/Analytics  
@@ -273,4 +275,6 @@ Firestore security rules are defined in the Firebase Console under the **Firesto
 All metrics are collected using **Firebase Analytics**. The app tracks user engagement, retention, adoption, and task success through custom events and built-in tracking. Key events like account creation, Spotify linking, and recommendation interactions are logged directly from the frontend using Firebase’s analytics tools.
 
 ## Remote Configuration  
+
 If Remote Configuration is used with your app, describe the configurations controlled by it and the typical instances in which a component would be updated.
+
