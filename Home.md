@@ -233,9 +233,20 @@ List of API endpoints with descriptions of their purpose.
 
 ## Authentication
 
-# G. Backend Services
+## G. Backend Services
 
-**Purpose:** Detail the configuration and usage of various services integrated into the app.
+**Purpose:**  
+Detail the configuration and usage of various services integrated into the app.
+
+A Firebase project was configured using the **Blaze Plan**, which provides scalable backend capabilities for production. The backend integrates multiple Firebase services to ensure secure, efficient, and dynamic app operations:
+
+- **Email Authentication**: Enables secure sign-up and login using email and password.
+- **Firestore & Storage Rules**: Manages user data and enforces access controls to ensure users can only access their own content.
+- **User Collections**: Stores user-related information such as profile data and preferences.
+- **Metrics and Analytics**: Uses Firebase Analytics to track user activity, retention, and key events within the app.
+- **Remote Configuration and A/B Testing**: Allows dynamic adjustment of app parameters and controlled experimentation to optimize user experience (e.g., testing background color on the login/signup page).
+
+These backend services work together to provide a secure, flexible, and user-focused app experience.
 
 ## Authentication
 
