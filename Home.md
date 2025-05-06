@@ -124,6 +124,8 @@ Each document in `liked_songs` is associated with a user and includes metadata s
 ## Database Diagram  
 Visual representation of the collections and documents.
 
+<img width="1001" alt="image" src="https://github.com/user-attachments/assets/53cbbcd3-d8d2-4e8a-a4e8-5ea8ac705512" />
+
 ## JSON Schema  
 305Soft standard JSON schema
 
