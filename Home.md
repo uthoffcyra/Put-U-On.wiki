@@ -1,6 +1,6 @@
 Welcome to the Put U On wiki!
 
-Cyra, Emily, Marcus Diaz, Michael, Omar
+Cyra Uthoff, Emily Bardsley, Marcus Diaz, Michael Nester, Omar Dovesi
 
 ## Table of Contents
 
@@ -11,12 +11,12 @@ Put U On
 
 **Purpose:**
 Provide a high-level overview of the project, including its goals and objectives.  
-Put U On aims to help users discover new music and break out of their usual listening patterns by offering personalized album recommendations based on mood, weather, and suggestions from real people.
+Put U On aims to help users discover new music and break out of their usual listening patterns by offering personalized song recommendations based on mood, weather, and suggestions from real people.
 
 **Brief Description:**  
-Put U On is a music discovery app designed to solve common challenges listeners face when trying to find fresh, meaningful music. The app curates album recommendations using mood-based algorithms and allows friends to share music suggestions. It targets younger audiences interested in exploring new genres and connecting through music.
+Put U On is a music discovery app designed to solve common challenges listeners face when trying to find fresh, meaningful music. The app curates track recommendations using multiple algorithms, taking the current weather into context for mood engagement, and allows friends to share music suggestions. It targets younger audiences interested in exploring new genres and connecting through music.
 
-**Main Features:**  
+**Main Features:** Put U On features multiple interesting music recommendation algorithms, as well as ways to share those tracks with your friends and the world.
 
 **Technologies Used:** Dart/Flutter, FlutterFlow, Firestore, Firebase, Figma
 
@@ -37,6 +37,9 @@ The frontend is developed using **FlutterFlow**,
 - **Algorithm Selection Modal:** Allows users to choose between different recommendation styles, such as:
   - **Standard Flavor:** Uses genre preferences for traditional recommendations.
   - **Weather AI Flavor:** Incorporates real-time weather data and mood context for suggestions.
+- **Liked Songs Screen:** Lists the songs the user has liked, with the most recent tracks at the top. These saved tracks can be removed, opened in Spotify, or shared as a 'recommendation'.
+- **Recommendations/Social Screen:** This screen allows you to see tracks recommended by others. Two sorts are available: seeing recommendations from all users, or from those you follow as 'friends'. These tracks can be opened on Spotify.
+  - **Friends List:** This subpage of the Recommendations Screen allows users to see their currently followed users and add/remove them.
 
 ---
 
@@ -95,6 +98,9 @@ The Firestore database stores structured user and music data. The `users` collec
 | NPS            | Double           |
 | login_count    | Integer          |
 | manual_tags    | List\<String\>   |
+|last_used_flavor| String           |
+|dynamic_weights | String           |
+| followers | List\<Doc Reference (users)\>|
 
 ---
 
@@ -106,6 +112,12 @@ The Firestore database stores structured user and music data. The `users` collec
 | artist       | String                 |
 | rating       | Integer                |
 | user         | Doc Reference (users)  |
+| cover_art | Image Path |
+|url| String|
+|explicit|Boolean|
+|added|DateTime|
+|recommended|Boolean|
+
 
 Each document in `liked_songs` is associated with a user and includes metadata such as song title, artist, and a numeric rating.
 
