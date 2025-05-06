@@ -245,8 +245,6 @@ List of API endpoints with descriptions of their purpose.
 }
 ```
 
-## Authentication
-
 ## G. Backend Services
 
 **Purpose:**  
@@ -290,6 +288,18 @@ The application uses **email and password authentication** to verify user identi
 ## Cloud Functions  
 
 Overview of Cloud Functions used, their triggers, code, code documentation, and deployment.
+
+1. `getRecommendations`
+  - As an argument, takes one of the user's liked genres. By default, uses "Jazz".
+  - Returns a JSON object including a number of songs that fit that genre.
+
+Example:
+
+<img width="330" alt="image" src="https://github.com/user-attachments/assets/bb9035ff-7436-46d9-8f93-6ca4050b89cd" />
+
+2. `getSongMetadata`
+  - As an argument, takes a number of 'queries' as JSON, each with a song title and artist.
+  - Returns a list of songs with the appropriate metadata, using the same format as the `getRecommendations` cloud function.
 
 ## Database Security  
 
