@@ -355,7 +355,7 @@ Using **Remote Config + A/B Testing** together allows product teams to:
 - Adjust or rollback changes instantly if needed.
 - Ensure critical paths remain stable through automated testing.
 
-###YouTube Playback Flow Documentation
+# YouTube Playback Flow Documentation
 **Overview:**
 This document provides a technical overview of the implementation for dynamically retrieving and playing YouTube videos based on recommended music tracks within the application. The process leverages the YouTube Data API to obtain the video information corresponding to a specific song and artist and displays the video inside a popup modal with an embedded YouTube player. The implementation ensures that the correct video is dynamically loaded each time the user initiates playback from a recommendation card.
 
